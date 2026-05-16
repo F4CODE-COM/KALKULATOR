@@ -1,0 +1,76 @@
+<!-- Menentukan bahwa dokumen ini menggunakan HTML5 -->
+<!DOCTYPE html>
+
+<!-- Tag utama HTML, lang="id" berarti bahasa halaman adalah Indonesia -->
+<html lang="id">
+
+<head>
+    <!-- Menentukan encoding karakter UTF-8 agar simbol/huruf tampil normal -->
+    <meta charset="UTF-8">
+
+    <!-- Membuat tampilan responsive di HP/tablet -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul yang tampil di tab browser -->
+    <title>KalkulatorGW</title>
+
+    <!-- ini yang Menghubungkan file CSS dengan html -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Container utama kalkulator -->
+<div class="calculator">
+
+    <!-- Input untuk menampilkan angka dan hasil kalkulator -->
+    <!-- type="text" = input berupa teks --> 
+    <!-- id="display" = identifier agar bisa dipanggil di JS -->
+    <!-- disabled = input tidak bisa diketik langsung oleh user -->
+    <input type="text" id="display" disabled>
+
+<!-- Container tombol-tombol -->
+<div class="buttons">
+
+    <!-- onclick = menjalankan fungsi JavaScript saat tombol diklik -->
+    <!-- add('7') berarti mengirim angka 7 ke fungsi add -->
+    <button onclick="add('7')">7</button>
+    <button onclick="add('8')">8</button>
+    <button onclick="add('9')">9</button>
+
+    <!-- Tombol operator pembagian -->
+    <button onclick="add('/')">/</button>
+
+    <button onclick="add('4')">4</button>
+    <button onclick="add('5')">5</button>
+    <button onclick="add('6')">6</button>
+
+    <!-- Operator perkalian -->
+    <button onclick="add('*')">*</button>
+
+    <button onclick="add('1')">1</button>
+    <button onclick="add('2')">2</button>
+    <button onclick="add('3')">3</button>
+
+    <!-- Operator pengurangan -->
+    <button onclick="add('-')">-</button>
+
+    <button onclick="add('0')">0</button>
+
+    <!-- Memanggil fungsi untuk menghapus isi display -->
+    <button onclick="clearDisplay()">C</button>
+
+    <!-- Menjalankan perhitungan -->
+    <button onclick="calculate()">=</button>
+
+    <!-- Operator penjumlahan -->
+    <button onclick="add('+')">+</button>
+
+</div>
+</div>
+
+<!-- Menghubungkan file JavaScript dengan html  -->
+<script src="script.js"></script>
+
+</body>
+</html>
